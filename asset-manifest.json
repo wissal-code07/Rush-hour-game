@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Rush-hour-game/static/css/main.d740098b.css",
+    "main.js": "/Rush-hour-game/static/js/main.24527661.js",
+    "static/js/453.d7446e4a.chunk.js": "/Rush-hour-game/static/js/453.d7446e4a.chunk.js",
+    "index.html": "/Rush-hour-game/index.html",
+    "main.d740098b.css.map": "/Rush-hour-game/static/css/main.d740098b.css.map",
+    "main.24527661.js.map": "/Rush-hour-game/static/js/main.24527661.js.map",
+    "453.d7446e4a.chunk.js.map": "/Rush-hour-game/static/js/453.d7446e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d740098b.css",
+    "static/js/main.24527661.js"
+  ]
+}
